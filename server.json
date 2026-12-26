@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.tinyall/mcp",
+  "title": "TinyAll Local Media Optimizer",
+  "description": "100% local, zero-upload MCP server for image compression (exact target-KB binary search), WebP/AVIF conversion, image merging, and PDF optimization.",
+  "websiteUrl": "https://tinyall.com",
+  "repository": {
+    "url": "https://github.com/tinyall-com/tinyall-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "tinyall-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
