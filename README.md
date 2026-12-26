@@ -108,3 +108,11 @@ npm run typecheck
 ## License
 
 MIT © [TinyAll.com](https://tinyall.com)
+
+---
+
+## Listed on Glama
+
+Browse the tools, check the quality score, and test this server in the MCP Inspector on [Glama](https://glama.ai/mcp/servers/tinyall-com/tinyall-mcp):
+
+[![tinyall-com/tinyall-mcp MCP server](https://glama.ai/mcp/servers/tinyall-com/tinyall-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tinyall-com/tinyall-mcp)
