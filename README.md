@@ -116,3 +116,5 @@ MIT © [TinyAll.com](https://tinyall.com)
 Browse the tools, check the quality score, and test this server in the MCP Inspector on [Glama](https://glama.ai/mcp/servers/tinyall-com/tinyall-mcp):
 
 [![tinyall-com/tinyall-mcp MCP server](https://glama.ai/mcp/servers/tinyall-com/tinyall-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tinyall-com/tinyall-mcp)
+
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tinyall-com/tinyall-mcp)
